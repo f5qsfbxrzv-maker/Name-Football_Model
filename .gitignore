@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+inputs/*.csv
+final_picks.csv
+full_analysis.csv
+.DS_Store
